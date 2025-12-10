@@ -1,0 +1,210 @@
+{
+	"info": {
+		"_postman_id": "5607f8ea-8285-42b8-83b6-a2045b354662",
+		"name": "Node Apis",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50723384",
+		"_collection_link": "https://hasansyscrowd-9600773.postman.co/workspace/hasan-syscrowd's-Workspace~1ea5d819-b037-4e34-8068-43bf1aca846d/collection/50723384-5607f8ea-8285-42b8-83b6-a2045b354662?action=share&source=collection_link&creator=50723384"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "Register",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Admin\",\r\n  \"email\": \"admin@admin.com\",\r\n  \"password\": \"admin\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/auth/register",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"auth",
+								"register"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Products",
+			"item": [
+				{
+					"name": "Add Products",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MzlhOWFiYzViOGIwNjkxMzlhNzYzZCIsImlhdCI6MTc2NTM4Njc5NCwiZXhwIjoxNzY1OTkxNTk0fQ.0evHAcCwJXBzzZd_UjUJbu4G4rYogDDCl_9E5nxfVzs",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"iPhone 15\",\r\n  \"description\": \"Latest Apple iPhone with amazing features\",\r\n  \"price\": 1299,\r\n  \"stock\": 50,\r\n  \"images\": [\r\n    \"https://images.unsplash.com/photo-iphone15-1\",\r\n    \"https://images.unsplash.com/photo-iphone15-2\"\r\n  ]\r\n}\r\n"
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/products",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"products"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Cart",
+			"item": [
+				{
+					"name": "Add to Cart",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MzlhOWFiYzViOGIwNjkxMzlhNzYzZCIsImlhdCI6MTc2NTM4Njc5NCwiZXhwIjoxNzY1OTkxNTk0fQ.0evHAcCwJXBzzZd_UjUJbu4G4rYogDDCl_9E5nxfVzs",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"productId\": \"6939ab3ad162071aacc801c7\",\r\n  \"quantity\": 2\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/cart",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"cart"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Checkout",
+			"item": [
+				{
+					"name": "Checkout",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MzlhOWFiYzViOGIwNjkxMzlhNzYzZCIsImlhdCI6MTc2NTM4Njc5NCwiZXhwIjoxNzY1OTkxNTk0fQ.0evHAcCwJXBzzZd_UjUJbu4G4rYogDDCl_9E5nxfVzs",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:5000/api/orders/checkout",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"orders",
+								"checkout"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "View My Orders",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MzlhOWFiYzViOGIwNjkxMzlhNzYzZCIsImlhdCI6MTc2NTM4Njc5NCwiZXhwIjoxNzY1OTkxNTk0fQ.0evHAcCwJXBzzZd_UjUJbu4G4rYogDDCl_9E5nxfVzs",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:5000/api/orders",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"orders"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
