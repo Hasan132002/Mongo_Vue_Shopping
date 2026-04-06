@@ -1,15 +1,22 @@
 {
   "name": "ecommerce-api",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "MEVN E-Commerce Application",
+  "main": "server.js",
+  "type": "commonjs",
   "scripts": {
-    "dev": "node server.js"
+    "start": "node server.js",
+    "server": "nodemon server.js",
+    "client": "cd client && npm run serve",
+    "client:install": "cd client && npm install",
+    "client:build": "cd client && npm run build",
+    "seed": "node seed.js",
+    "dev": "node seed.js && concurrently \"npm run server\" \"npm run client\"",
+    "install:all": "npm install && cd client && npm install"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "body-parser": "^2.2.1",
@@ -22,6 +29,7 @@
     "swagger-ui-express": "^5.0.1"
   },
   "devDependencies": {
+    "concurrently": "^9.1.2",
     "nodemon": "^3.1.11"
   }
 }
